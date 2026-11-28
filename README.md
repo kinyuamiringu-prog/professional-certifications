@@ -14,11 +14,15 @@ My professional training complements my industry experience, enabling me to inte
 |---|---|---|---|
 | Data Analysis – Excel and Power BI | Idealnovate | 2026 | [View Certificate](./data-analytics-and-management/Idealnovate-Data-Analytics-2026.pdf) |
 | Data Entry Training and Mentorship | Ajira Digital Programme | 2024 | [View Certificate](./data-analytics-and-management/Ajira-Data-Entry-2024.pdf) |
-| Virtual Assistance | Ajira Digital Programme | 2024 | — |
-| Content Writing | Ajira Digital Programme | 2024 | — |
-| Digital Marketing & eCommerce | Ajira Digital Programme | 2023 | — |
+| Virtual Assistance | Ajira Digital Programme | 2024 | [View Certificate](./digital-business-and-virtual-assistance/Ajira-Virtual-Assistance-2024.pdf) |
+| Content Writing | Ajira Digital Programme | 2024 | [View Certificate](./digital-business-and-virtual-assistance/Ajira-Content-Writing-2024.pdf) |
+| Digital Marketing & eCommerce | Ajira Digital Programme | 2023 | [View Certificate](./digital-business-and-virtual-assistance/Ajira-Digital-Marketing-eCommerce-2023.pdf) |
+| Basics of Digital Marketing | UniAthena | 2024 | [View Certificate](./digital-business-and-virtual-assistance/UniAthena-Digital-Marketing-2024.pdf) |
 
-[Explore Data Analytics & Data Management Credentials](./data-analytics-and-management/)
+### Explore Professional Credentials by Category
+
+- [Data Analytics & Data Management](./data-analytics-and-management/)
+- [Digital Business & Virtual Assistance](./digital-business-and-virtual-assistance/)
 
 ## Business Applications
 
