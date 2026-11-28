@@ -19,7 +19,8 @@ My training in data analytics and data management complements my professional ex
 - Mentorship: Five weeks
 - Year: 2024
 - [View Certificate](./Ajira-Data-Entry-2024.pdf)
-- ### UniAthena – Essentials of MS Excel
+  
+ ### UniAthena – Essentials of MS Excel
 
 - Programme: Essentials of MS Excel – Formulas and Functions
 - Institution: UniAthena
