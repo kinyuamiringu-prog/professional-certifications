@@ -1,2 +1,45 @@
-# professional-certifications
-Professional certifications, specialised training and continuous professional development in business operations, financial services, data analytics, business intelligence, artificial intelligence, digital marketing, entrepreneurship and leadership.
+# Professional Certifications & Development
+
+**Business Operations | Data Analytics | Digital Finance | Digital Business Solutions**
+
+## Professional Overview
+
+I am a Business and Operations Professional with over 15 years of experience in banking operations, digital financial services, financial controls and business process improvement.
+
+My professional training complements my industry experience, enabling me to integrate business knowledge, data analytics and digital tools to address practical business challenges.
+
+## Professional Credentials
+
+| Professional Training | Institution | Year |
+|---|---|---|
+| Data Analysis – Excel and Power BI | Idealnovate | 2026 |
+| Data Entry Training and Mentorship | Ajira Digital Programme | 2024 |
+| Virtual Assistance | Ajira Digital Programme | 2024 |
+| Content Writing | Ajira Digital Programme | 2024 |
+| Digital Marketing & eCommerce | Ajira Digital Programme | 2023 |
+
+## Business Applications
+
+My professional experience and specialised training support the following business solutions:
+
+- Data management, cleaning and validation
+- Financial analysis and reconciliation
+- Business intelligence and performance reporting
+- Spreadsheet modelling and interactive dashboards
+- Business administration and virtual assistance
+- Digital marketing and eCommerce support
+- Business content and professional communication
+- Operational efficiency and process improvement
+
+## Professional Portfolio
+
+Explore my practical projects and professional experience:
+
+- [Data Analytics Portfolio](https://github.com/kinyuamiringu-prog/data-analytics-portfolio)
+- [GitHub Professional Profile](https://github.com/kinyuamiringu-prog)
+- [Professional Website](https://kinyuamiringu.com/)
+- [LinkedIn](https://www.linkedin.com/in/augustine-miring-u/)
+
+---
+
+*Combining professional experience, continuous learning and technology to deliver practical business solutions.*
