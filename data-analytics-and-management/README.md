@@ -19,6 +19,16 @@ My training in data analytics and data management complements my professional ex
 - Mentorship: Five weeks
 - Year: 2024
 - [View Certificate](./Ajira-Data-Entry-2024.pdf)
+- ### UniAthena – Essentials of MS Excel
+
+- Programme: Essentials of MS Excel – Formulas and Functions
+- Institution: UniAthena
+- Academic Partner: Cambridge International Qualifications, UK
+- Credential: Certificate of Completion
+- Completion Date: 7 June 2024
+- Verification: Blockchain-verified certificate with QR code
+- [View Certificate](./UniAthena-Excel-Formulas-2024.pdf)
+
 ## Practical Business Applications
 
 - Data entry, validation and quality assurance
