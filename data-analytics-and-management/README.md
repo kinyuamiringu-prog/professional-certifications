@@ -1,0 +1,38 @@
+# Data Analytics & Data Management
+
+My training in data analytics and data management complements my professional experience in banking operations, financial controls and business process improvement.
+
+## Professional Training
+
+### Idealnovate – Data Analysis
+
+- Programme: Introduction to Excel and Power BI
+- Qualification: Data Analysis – Elementary Level
+- Year: 2026
+
+### Ajira Digital Programme – Data Entry
+
+- Programme: Data Entry Training and Mentorship
+- Qualification: Certificate of Completion
+- Year: 2024
+
+## Practical Business Applications
+
+- Data entry, validation and quality assurance
+- Data cleaning and transformation
+- Financial reconciliation and exception analysis
+- Spreadsheet analysis and financial modelling
+- Interactive dashboards and performance reporting
+- Business intelligence and decision support
+
+## Practical Projects
+
+Explore my [Data Analytics Portfolio](https://github.com/kinyuamiringu-prog/data-analytics-portfolio) for practical applications of these competencies.
+
+## Credential Verification
+
+The supporting certificates provide documentary evidence of completed professional training.
+
+---
+
+[Back to Professional Certifications](../README.md)
