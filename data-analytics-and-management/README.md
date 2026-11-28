@@ -7,15 +7,18 @@ My training in data analytics and data management complements my professional ex
 ### Idealnovate – Data Analysis
 
 - Programme: Introduction to Excel and Power BI
-- Qualification: Data Analysis – Elementary Level
+- Credential: Certificate of Participation
+- Level: Data Analysis – Elementary Level
 - Year: 2026
+- [View Certificate](./Idealnovate-Data-Analytics-2026.pdf)
 
 ### Ajira Digital Programme – Data Entry
 
 - Programme: Data Entry Training and Mentorship
-- Qualification: Certificate of Completion
+- Credential: Certificate of Completion
+- Mentorship: Five weeks
 - Year: 2024
-
+- [View Certificate](./Ajira-Data-Entry-2024.pdf)
 ## Practical Business Applications
 
 - Data entry, validation and quality assurance
