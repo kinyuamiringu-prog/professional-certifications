@@ -37,7 +37,8 @@ My professional training complements my industry experience, enabling me to inte
 - [Leadership & Professional Development](leadership-and-professional-development/)
 - [Banking & Financial Services](banking-and-financial-services/)
 - [Entrepreneurship & Business Development](entrepreneurship-and-business-development/)
-
+- [Artificial Intelligence & Automation](artificial-intelligence-and-automation/)
+  
 ## Business Applications
 
 My professional experience and specialised training support the following business solutions:
