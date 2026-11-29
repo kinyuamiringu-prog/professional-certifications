@@ -32,10 +32,11 @@ My professional training complements my industry experience, enabling me to inte
 
 ### Explore Professional Credentials by Category
 
-- [Data Analytics & Data Management](./data-analytics-and-management/)
-- [Digital Business & Virtual Assistance](./digital-business-and-virtual-assistance/)
+- [Data Analytics & Data Management](data-analytics-and-management/)
+- [Digital Business & Virtual Assistance](digital-business-and-virtual-assistance/)
 - [Leadership & Professional Development](leadership-and-professional-development/)
 - [Banking & Financial Services](banking-and-financial-services/)
+- [Entrepreneurship & Business Development](entrepreneurship-and-business-development/)
 
 ## Business Applications
 
