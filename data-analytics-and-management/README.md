@@ -30,6 +30,35 @@ My training in data analytics and data management complements my professional ex
 - Verification: Blockchain-verified certificate with QR code
 - [View Certificate](./UniAthena-Excel-Formulas-2024.pdf)
 
+### UniAthena – Essentials of Data Visualization using MS Excel
+
+- Programme: Essentials of Data Visualization using MS Excel
+- Institution: UniAthena
+- Academic Partner: Acacia University Professional Development
+- Credential: Certificate of Completion
+- Completion Date: 11 July 2024
+- Verification: Blockchain-verified certificate with QR code
+- [View Certificate](./UniAthena-Excel-Data-Visualization-2024.pdf)
+### UniAthena – Basics of Microsoft Power BI
+
+- Programme: Basics of Microsoft Power BI
+- Institution: UniAthena
+- Academic Partner: Cambridge International Qualifications, UK
+- Credential: Certificate of Completion
+- Completion Date: 22 January 2025
+- Verification: Blockchain-verified certificate with QR code
+- [View Certificate](./UniAthena-Power-BI-2025.pdf)
+
+### UniAthena – Basics of Data Analytics & Macros in Excel
+
+- Programme: Basics of Data Analytics & Macros in Excel
+- Institution: UniAthena
+- Academic Partner: Cambridge International Qualifications, UK
+- Credential: Certificate of Completion
+- Completion Date: 4 September 2025
+- Verification: Blockchain-verified certificate with QR code
+- [View Certificate](./UniAthena-Data-Analytics-Excel-Macros-2025.pdf)
+
 ## Practical Business Applications
 
 - Data entry, validation and quality assurance
