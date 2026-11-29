@@ -10,16 +10,22 @@ I combine practical management experience with leadership principles, customer-c
 
 ## Professional Training
 
-### Positive Leadership
+### EIB – Positive Leadership
 
 - Programme: Positive Leadership
+- Institution: EIB
+- Year: 2018
 - Focus: Leadership development and team effectiveness
+- [View Certificate](EIB-Positive-Leadership-2018.pdf)
 
-### Customer Service & Experience
+### IDS – Customer Service Culture Change
 
-- Programme: Customer Service & Experience
+- Programme: Customer Service Culture Change
+- Institution: IDS
+- Year: 2014
 - Focus: Customer-centric service delivery and customer experience management
-
+- [View Certificate](IDS-Customer-Service-Culture-Change-2014.pdf)
+  
 ## Practical Business Applications
 
 - Team leadership and performance management
