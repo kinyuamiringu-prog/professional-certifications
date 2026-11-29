@@ -13,6 +13,9 @@ My professional training complements my industry experience, enabling me to inte
 | Professional Training | Institution | Year | Credential |
 |---|---|---|---|
 | Data Analysis – Excel and Power BI | Idealnovate | 2026 | [View Certificate](./data-analytics-and-management/Idealnovate-Data-Analytics-2026.pdf) |
+| Basics of Data Analytics & Macros in Excel | UniAthena | 2025 | [View Certificate](./data-analytics-and-management/UniAthena-Data-Analytics-Excel-Macros-2025.pdf) |
+| Basics of Microsoft Power BI | UniAthena | 2025 | [View Certificate](./data-analytics-and-management/UniAthena-Power-BI-2025.pdf) |
+| Essentials of Data Visualization using MS Excel | UniAthena | 2024 | [View Certificate](./data-analytics-and-management/UniAthena-Excel-Data-Visualization-2024.pdf) |
 | Essentials of MS Excel – Formulas and Functions | UniAthena | 2024 | [View Certificate](./data-analytics-and-management/UniAthena-Excel-Formulas-2024.pdf) |
 | Data Entry Training and Mentorship | Ajira Digital Programme | 2024 | [View Certificate](./data-analytics-and-management/Ajira-Data-Entry-2024.pdf) |
 | Virtual Assistance | Ajira Digital Programme | 2024 | [View Certificate](./digital-business-and-virtual-assistance/Ajira-Virtual-Assistance-2024.pdf) |
