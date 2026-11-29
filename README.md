@@ -22,11 +22,14 @@ My professional training complements my industry experience, enabling me to inte
 | Content Writing | Ajira Digital Programme | 2024 | [View Certificate](./digital-business-and-virtual-assistance/Ajira-Content-Writing-2024.pdf) |
 | Digital Marketing & eCommerce | Ajira Digital Programme | 2023 | [View Certificate](./digital-business-and-virtual-assistance/Ajira-Digital-Marketing-eCommerce-2023.pdf) |
 | Basics of Digital Marketing | UniAthena | 2024 | [View Certificate](./digital-business-and-virtual-assistance/UniAthena-Digital-Marketing-2024.pdf) |
+| Positive Leadership | EIB | 2018 | [View Certificate](leadership-and-professional-development/EIB-Positive-Leadership-2018.pdf) |
+| Customer Service Culture Change | IDS | 2014 | [View Certificate](leadership-and-professional-development/IDS-Customer-Service-Culture-Change-2014.pdf) |
 
 ### Explore Professional Credentials by Category
 
 - [Data Analytics & Data Management](./data-analytics-and-management/)
 - [Digital Business & Virtual Assistance](./digital-business-and-virtual-assistance/)
+- [Leadership & Professional Development](leadership-and-professional-development/)
 
 ## Business Applications
 
